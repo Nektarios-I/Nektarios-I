@@ -35,7 +35,7 @@ I build data and AI systems whose results can be checked: no leaked data, clear 
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Nektarios-I/Kouppi"><img src="assets/kouppi.png" alt="KOUPPI" width="100%"></a>
+      <a href="https://github.com/Nektarios-I/Kouppi"><img src="assets/kouppi.webp" alt="KOUPPI" width="100%"></a>
       <h3><a href="https://github.com/Nektarios-I/Kouppi">KOUPPI</a></h3>
       <p>Real-time multiplayer card game with an authoritative server. <a href="https://kouppi-web.vercel.app">Play it</a>.</p>
     </td>
